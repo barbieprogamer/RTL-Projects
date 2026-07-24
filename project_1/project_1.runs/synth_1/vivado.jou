@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Fri Jul 24 16:26:23 2026
+# Process ID         : 132811
+# Current directory  : /home/claire/VivadoProj/project_1/project_1.runs/synth_1
+# Command line       : vivado -log rainbow_phase.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source rainbow_phase.tcl
+# Log file           : /home/claire/VivadoProj/project_1/project_1.runs/synth_1/rainbow_phase.vds
+# Journal file       : /home/claire/VivadoProj/project_1/project_1.runs/synth_1/vivado.jou
+# Running On         : claire-Lenovo-Slim-Pro-7-14ARP8
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 26.04 LTS
+# Processor Detail   : AMD Ryzen 7 7735HS with Radeon Graphics
+# CPU Frequency      : 4391.969 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 13777 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 18072 MB
+# Available Virtual  : 6896 MB
+#-----------------------------------------------------------
+source rainbow_phase.tcl -notrace
