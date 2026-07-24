@@ -1,0 +1,23 @@
+# Vivado generated files
+.Xil/
+.cache/
+.gen/
+.hw/
+.ip_user_files/
+.runs/
+.sim/
+
+*.jou
+*.log
+*.str
+*.dmp
+*.wdb
+*.wcfg
+*.pb
+*.bit
+*.bin
+*.ltx
+
+# OS/editor files
+.DS_Store
+Thumbs.db
